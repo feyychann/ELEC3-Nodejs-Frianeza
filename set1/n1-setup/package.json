@@ -1,0 +1,18 @@
+{
+  "name": "n1-setup",
+  "version": "1.0.0",
+  "description": "This is the N1 project setup and the package management",
+  "license": "ISC",
+  "author": "Maribel Frianeza",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+  "start": "node index.js"
+},
+  "dependencies": {
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

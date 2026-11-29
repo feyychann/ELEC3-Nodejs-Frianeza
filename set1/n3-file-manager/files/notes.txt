@@ -1,0 +1,2 @@
+Hello everyone, my name is Maribel from BSIT B
+This sentece will be added in the notes.txt using the update command
