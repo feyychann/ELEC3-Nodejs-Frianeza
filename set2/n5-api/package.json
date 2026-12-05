@@ -1,0 +1,10 @@
+{
+  "name": "n5-api",
+  "version": "1.0.0",
+  "description": "N5: REST-style books API using Node's built-in http module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC"
+}
