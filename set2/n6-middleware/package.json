@@ -1,0 +1,10 @@
+{
+  "name": "n6-middleware",
+  "version": "1.0.0",
+  "description": "N6: Middleware and API Testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC"
+}
